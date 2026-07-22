@@ -10,5 +10,17 @@
         Title="Home"
         ContentTemplate="{DataTemplate local:MainPage}"
         Route="MainPage" />
+    <ShellContent
+        Title="RewardsPage"
+        ContentTemplate="{DataTemplate local:RewardsPage}"
+        Route="RewardsPage" />
+    <ShellContent
+        Title="Planner"
+        ContentTemplate="{DataTemplate local:PlannerPage}"
+        Route="PlannerPage" />
+    <ShellContent
+        Title="Focus"
+        ContentTemplate="{DataTemplate local:FocusPage}"
+        Route="FocusPage" />
 
 </Shell>
