@@ -9,10 +9,51 @@
             Spacing="25">
 
             <Label
-                Text="Main Page"
+                Text="Student Life Companion"
                 Style="{StaticResource Headline}"
                 SemanticProperties.HeadingLevel="Level1" />
-
+            <Label
+                Text="Welcome to your Student Life Companion"
+                Style="{StaticResource SubHeadline}"
+                SemanticProperties.HeadingLevel="Level2"/>
+            <Image
+                Source="doge.png"
+                HeightRequest="200" />
+            <VerticalStackLayout>
+                <Label
+                    Text="Study Date" />
+                <DatePicker
+                    x:Name="StudyDatePicker" />
+            </VerticalStackLayout>
+            <VerticalStackLayout
+                Spacing="13">
+                <Label
+                    Text="Study Progression" />
+                <Label
+                    x:Name="ProgressLabel"
+                    Text="0%"
+                    FontSize="12"
+                    HorizontalOptions="Center" />
+                <Grid
+                    ColumnDefinitions="Auto,*,Auto"
+                    ColumnSpacing="10">
+                    <Button
+                        Grid.Column="0"
+                        Text="-"
+                        x:Name="DecreaseButton"
+                        Clicked="DecreaseProgress" />
+                    <ProgressBar
+                        Grid.Column="1"
+                        x:Name="StudyProgressBar"
+                        Progress="0"
+                        HeightRequest="10"/>
+                    <Button
+                        Grid.Column="2"
+                        Text="+"
+                        x:Name="IncreaseButton"
+                        Clicked="IncreaseProgress" />
+                </Grid>
+            </VerticalStackLayout>
         </VerticalStackLayout>
     </ScrollView>
 
