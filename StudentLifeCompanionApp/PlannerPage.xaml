@@ -7,12 +7,32 @@
         <VerticalStackLayout
             Padding="30,0"
             Spacing="25">
-
+        
             <Label
-                Text="Planner Page"
+                Text="Plan your study"
                 Style="{StaticResource Headline}"
                 SemanticProperties.HeadingLevel="Level1" />
-            
+            <VerticalStackLayout>
+                <Label
+                    Text="Study Subject" />
+                <Picker
+                    x:Name="PlannerPicker"
+                    Title="Select a Planner Option">
+                    <Picker.ItemsSource>
+                        <x:Array Type="{x:Type x:String}">
+                            <x:String>Math</x:String>
+                            <x:String>Science</x:String>
+                            <x:String>English</x:String>
+                        </x:Array>
+                    </Picker.ItemsSource>
+                </Picker>
+            </VerticalStackLayout>
+            <VerticalStackLayout>
+                <DatePicker
+                    x:Name="PlannerDatePicker" />
+                <TimePicker
+                    x:Name="PlannerTimePicker"/>
+            </VerticalStackLayout>
         </VerticalStackLayout>
     </ScrollView>
 
