@@ -6,7 +6,7 @@
     <ScrollView>
         <VerticalStackLayout
             Padding="30,0"
-            Spacing="25">
+            Spacing="30">
         
             <Label
                 Text="Plan your study"
@@ -20,9 +20,11 @@
                     Title="Select a Planner Option">
                     <Picker.ItemsSource>
                         <x:Array Type="{x:Type x:String}">
-                            <x:String>Math</x:String>
-                            <x:String>Science</x:String>
-                            <x:String>English</x:String>
+                            <x:String>Mobile App Development</x:String>
+                            <x:String>Software Testing</x:String>
+                            <x:String>Database Development</x:String>
+                            <x:String>Project Work</x:String>
+                            <x:String>Revision</x:String>
                         </x:Array>
                     </Picker.ItemsSource>
                 </Picker>
@@ -33,6 +35,39 @@
                 <TimePicker
                     x:Name="PlannerTimePicker"/>
             </VerticalStackLayout>
+            <VerticalStackLayout>
+                <Label
+                    Text="Study Sessions"
+                    HorizontalOptions="Center" />
+                <Stepper
+                    x:Name="PlannerStepper"
+                    Minimum="0"
+                    Maximum="10"
+                    Increment="1"
+                    HorizontalOptions="Center"
+                    ValueChanged="StepperUpdate"/>
+                <Label
+                    Text="0"
+                    x:Name="SessionAmount" 
+                    HorizontalOptions="Center"
+                    Style="{StaticResource Headline}"/>
+            </VerticalStackLayout>
+            <HorizontalStackLayout
+                HorizontalOptions="Center"
+                Spacing="10">
+                <Label
+                    Text="Study plan is ready:"
+                    VerticalOptions="Center"
+                    FontSize="17" />
+                <CheckBox
+                    IsChecked="False"
+                    x:Name="PlannerCheckBox" />
+            </HorizontalStackLayout>
+            <Button
+                Text="Save Plan"
+                Clicked="SavePlanClicked"/>
+            <Label
+                x:Name="PlanResults" />
         </VerticalStackLayout>
     </ScrollView>
 
